@@ -1,12 +1,12 @@
 {
-  "latestVersion": "1.5.5",
-  "versionCode": 53,
-  "downloadUrl": "https://github.com/amdsree/nadan-firewall-releases/releases/download/v1.5.5/NadanFirewall-v1.5.5.apk",
-  "releasePage": "https://github.com/amdsree/nadan-firewall-releases/releases/tag/v1.5.5",
+  "latestVersion": "1.5.6",
+  "versionCode": 54,
+  "downloadUrl": "https://github.com/amdsree/nadan-firewall-releases/releases/download/v1.5.6/NadanFirewall-v1.5.6.apk",
+  "releasePage": "https://github.com/amdsree/nadan-firewall-releases/releases/tag/v1.5.6",
   "website": "https://amdsree.github.io/nadan-firewall-releases/",
   "userGuideEnglish": "https://amdsree.github.io/nadan-firewall-releases/Nadan_Firewall_User_Guide_EN.pdf",
   "userGuideMalayalam": "https://amdsree.github.io/nadan-firewall-releases/Nadan_Firewall_User_Guide_ML.pdf",
-  "changelog": "v1.5.5: Built-in DNS Firewall with 1-tap automatic Snooze and Resume, fixed home-screen widget Snooze opening the app, fixed blank update link, added compact traffic-sign Allow/Block and Wi-Fi/Mobile controls, fixed false malware sinkhole on sideloaded self-updaters, and completed 23 security and battery hardening fixes.",
+  "changelog": "v1.5.6: Native C/lwIP per-app firewall engine enforcing real TCP, UDP, QUIC, and per-transport Wi-Fi/Mobile blocks alongside built-in Ad Shield and 1-tap Snooze (0.00% idle CPU, 16 KB page-aligned), configurable Default Quarantine Timer in Security Controls (5 min to 24 hours, default 1 hour), removed Allow/Block actions from quarantine notifications, blocked early connection-allow prompts before quarantine ends, and closed the install-time network leak window for new APKs.",
   "windows": {
     "latestVersion": "2.8.2",
     "versionCode": 282,
