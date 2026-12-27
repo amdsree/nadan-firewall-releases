@@ -1,12 +1,12 @@
 {
-  "latestVersion": "1.5.6",
-  "versionCode": 54,
-  "downloadUrl": "https://github.com/amdsree/nadan-firewall-releases/releases/download/v1.5.6/NadanFirewall-v1.5.6.apk",
-  "releasePage": "https://github.com/amdsree/nadan-firewall-releases/releases/tag/v1.5.6",
+  "latestVersion": "1.5.7",
+  "versionCode": 55,
+  "downloadUrl": "https://github.com/amdsree/nadan-firewall-releases/releases/download/v1.5.7/NadanFirewall-v1.5.7.apk",
+  "releasePage": "https://github.com/amdsree/nadan-firewall-releases/releases/tag/v1.5.7",
   "website": "https://amdsree.github.io/nadan-firewall-releases/",
   "userGuideEnglish": "https://amdsree.github.io/nadan-firewall-releases/Nadan_Firewall_User_Guide_EN.pdf",
   "userGuideMalayalam": "https://amdsree.github.io/nadan-firewall-releases/Nadan_Firewall_User_Guide_ML.pdf",
-  "changelog": "v1.5.6: Native C/lwIP per-app firewall engine enforcing real TCP, UDP, QUIC, and per-transport Wi-Fi/Mobile blocks alongside built-in Ad Shield and 1-tap Snooze (0.00% idle CPU, 16 KB page-aligned), configurable Default Quarantine Timer in Security Controls (5 min to 24 hours, default 1 hour), removed Allow/Block actions from quarantine notifications, blocked early connection-allow prompts before quarantine ends, and closed the install-time network leak window for new APKs.",
+  "changelog": "v1.5.7: Enterprise firewall hardening closing OEM sideload quarantine bypasses (Xiaomi/OnePlus/Oppo/Realme), universal DoT (TCP/UDP 853), TCP:53, QUIC DoH (UDP:443), expanded DoH resolver IP and canary domain blocking, raw UDP:53 fail-closed UID enforcement, 0 ms atomic Snooze/Resume tunnel swap, full Android Always-on VPN + Block connections without VPN compatibility (including API 29+ public detection fix for Android 12 to 17), Enterprise Strict Mode toggle, and Work Profile/Dual App warning.",
   "windows": {
     "latestVersion": "2.8.2",
     "versionCode": 282,
