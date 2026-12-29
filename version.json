@@ -1,12 +1,12 @@
 {
-  "latestVersion": "1.5.7",
-  "versionCode": 55,
-  "downloadUrl": "https://github.com/amdsree/nadan-firewall-releases/releases/download/v1.5.7/NadanFirewall-v1.5.7.apk",
-  "releasePage": "https://github.com/amdsree/nadan-firewall-releases/releases/tag/v1.5.7",
+  "latestVersion": "1.5.8",
+  "versionCode": 56,
+  "downloadUrl": "https://github.com/amdsree/nadan-firewall-releases/releases/download/v1.5.8/NadanFirewall-v1.5.8.apk",
+  "releasePage": "https://github.com/amdsree/nadan-firewall-releases/releases/tag/v1.5.8",
   "website": "https://amdsree.github.io/nadan-firewall-releases/",
   "userGuideEnglish": "https://amdsree.github.io/nadan-firewall-releases/Nadan_Firewall_User_Guide_EN.pdf",
   "userGuideMalayalam": "https://amdsree.github.io/nadan-firewall-releases/Nadan_Firewall_User_Guide_ML.pdf",
-  "changelog": "v1.5.7: Enterprise firewall hardening closing OEM sideload quarantine bypasses (Xiaomi/OnePlus/Oppo/Realme), universal DoT (TCP/UDP 853), TCP:53, QUIC DoH (UDP:443), expanded DoH resolver IP and canary domain blocking, raw UDP:53 fail-closed UID enforcement, 0 ms atomic Snooze/Resume tunnel swap, full Android Always-on VPN + Block connections without VPN compatibility (including API 29+ public detection fix for Android 12 to 17), Enterprise Strict Mode toggle, and Work Profile/Dual App warning.",
+  "changelog": "v1.5.8: Encrypted upstream DNS-over-TLS (RFC 7858 TLS 1.3 with strict hostname verification and pooled keep-alive sockets) to stop on-path Wi-Fi DNS spoofing with automatic UDP:53 fallback enforcing both upstream IP and port 53, plus Unicode NFKD and Cyrillic/Greek/fullwidth/math homoglyph folding with 512-char bounds in SocialEngineeringDetector and PackageSecurityAnalyzer to block spoofed scam APK names.",
   "windows": {
     "latestVersion": "2.8.2",
     "versionCode": 282,
